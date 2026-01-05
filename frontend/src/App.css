@@ -1,0 +1,40 @@
+/* Override react-tabs styles for dark theme */
+.react-tabs__tab-list {
+  border-bottom: 1px solid #333 !important;
+  margin: 0 0 10px 0 !important;
+  padding: 0 !important;
+  background-color: #1a1a1a !important;
+}
+
+.react-tabs__tab {
+  display: inline-block;
+  border: 1px solid transparent !important;
+  border-bottom: none !important;
+  bottom: -1px !important;
+  position: relative !important;
+  list-style: none !important;
+  padding: 12px 24px !important;
+  cursor: pointer !important;
+  background-color: #2a2a2a !important;
+  color: #ffffff !important;
+  border-bottom: 2px solid transparent !important;
+  transition: all 0.3s ease !important;
+}
+
+.react-tabs__tab--selected {
+  background-color: #333 !important;
+  border-bottom-color: #00d4ff !important;
+  color: #00d4ff !important;
+}
+
+.react-tabs__tab:hover {
+  background-color: #333 !important;
+}
+
+.react-tabs__tab-panel {
+  display: none !important;
+}
+
+.react-tabs__tab-panel--selected {
+  display: block !important;
+}

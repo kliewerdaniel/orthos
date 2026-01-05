@@ -1,0 +1,20 @@
+[
+  {
+    "step": 0,
+    "node": "input.v1",
+    "inputs": {
+      "value": {
+        "a": 4,
+        "b": 1
+      }
+    },
+    "outputs": {
+      "a": 4,
+      "b": 1
+    },
+    "assumptions": [],
+    "confidence": 1,
+    "timestamp": "2026-01-05T20:40:34.674Z",
+    "parent_steps": []
+  }
+]
